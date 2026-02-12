@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Invitation 💕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating hearts background -->
+    <div class="floating-hearts">
+        <span class="heart-float">🌻</span>
+        <span class="heart-float">💛</span>
+        <span class="heart-float">🌻</span>
+        <span class="heart-float">💛</span>
+        <span class="heart-float">🌻</span>
+        <span class="heart-float">💛</span>
+    </div>
+
+    <!-- Intro Screen -->
+    <div class="intro-screen" id="introScreen">
+        <div class="intro-card">
+            <h2 class="intro-title">Hellooo, Lkkk!,</h2>
+            <p class="intro-text">I want to ask you something...</p>
+            <button class="btn proceed-btn" onclick="showEnvelope()">proceed</button>
+        </div>
+    </div>
+
+    <!-- Envelope (hidden initially) -->
+    <div class="envelope-wrapper" id="envelopeWrapper" style="display: none;">
+        <div class="envelope" onclick="openEnvelope()">
+            <div class="envelope-flap"></div>
+            <div class="envelope-body">
+                <div class="heart-seal">🌻</div>
+            </div>
+            <p class="tap-text">Tap to Open</p>
+        </div>
+    </div>
+
+    <!-- Card (hidden initially) -->
+    <div class="container" id="cardContainer" style="display: none;">
+        <div class="card">
+            <div class="decorative-corner top-left">✨</div>
+            <div class="decorative-corner top-right">✨</div>
+            <div class="decorative-corner bottom-left">🌸</div>
+            <div class="decorative-corner bottom-right">🌸</div>
+            
+            <div class="emoji-heart">
+                <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3IwcWVxYThycWd0Z2NzdXd2ZWxhdWpoM2EyNHFkNXAxcTQ0c3R2NCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/CUYVTTUA7vasr0UOHd/giphy.gif" alt="hearts" class="heart-gif">
+            </div>
+            
+            <div class="title-wrapper">
+    
+                <h1 class="title">Babyyy, Will you be my Valentine??</h1>
+        
+            </div>
+            
+            <div class="message">
+                <p class="main-text">        
+                </p>
+            </div>
+
+            <div class="buttons">
+                <button class="btn yes-btn" onclick="handleYes()">Yes</button>
+                <button class="btn no-btn" onclick="handleNo()">No</button>
+            </div>
+            
+            <p class="dare-text">Try clicking No... If you dare 😏</p>
+            
+            <div id="response" class="response hidden"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
